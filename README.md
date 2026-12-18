@@ -85,9 +85,10 @@ claude mcp add --scope user zoom-chat \
 Its tools then show up as `mcp__zoom-chat__*`. Use them for Zoom reads
 instead of the built-in `mcp__claude_ai_Zoom_Team_Chat__*` tools.
 
-The registration on this machine still points at
-`~/.wclaude/mcp/zoom-chat-proxy.mjs`, which is now a symlink to the copy in
-this repo.
+Point the registration at the file in this clone, not at a copy, so a
+`git pull` is all an update takes. A work profile with its own config
+directory (for example `CLAUDE_CONFIG_DIR=~/.wclaude`) registers it the same
+way, with the variable set for the `claude mcp add` command and in `-e`.
 
 ### Environment
 
